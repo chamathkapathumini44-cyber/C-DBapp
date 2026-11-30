@@ -79,7 +79,7 @@ namespace app10
 
                 MySqlCommand sqlcmd = new MySqlCommand(insertSQL, connection);
                 sqlcmd.ExecuteNonQuery();
-                MessageBox.Show("New Recoard Added");
+                MessageBox.Show("New Recoard Added mudari");
 
 
                 this.getAllRecoreds();
