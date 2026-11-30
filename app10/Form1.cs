@@ -151,7 +151,7 @@ namespace app10
             }
             else
             {
-                DialogResult respond = MessageBox.Show("You are in the last recored.\nDo you want to move to first Record?", "Next", MessageBoxButtons.YesNo, MessageBoxIcon.Question,
+                DialogResult respond = MessageBox.Show("You are in the last recored.\nDo you want to move to first Record are you sure?", "Next", MessageBoxButtons.YesNo, MessageBoxIcon.Question,
                     MessageBoxDefaultButton.Button1);
                 if (respond == DialogResult.Yes)
                 {
